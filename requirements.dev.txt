@@ -4,4 +4,4 @@ coverage==7.18.0
 isort==9.0.2
 wheel==0.48.0
 mypy==2.5.0
-pylint==4.2.0
+pylint==4.2.1
